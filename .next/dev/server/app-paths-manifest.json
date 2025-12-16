@@ -1,0 +1,14 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/hotel/billing/page": "app/hotel/billing/page.js",
+  "/hotel/bookings/page": "app/hotel/bookings/page.js",
+  "/hotel/followups/page": "app/hotel/followups/page.js",
+  "/hotel/import-export/page": "app/hotel/import-export/page.js",
+  "/hotel/knowledge-base/page": "app/hotel/knowledge-base/page.js",
+  "/hotel/leads/page": "app/hotel/leads/page.js",
+  "/hotel/page": "app/hotel/page.js",
+  "/hotel/settings/page": "app/hotel/settings/page.js",
+  "/hotel/voice-calls/page": "app/hotel/voice-calls/page.js",
+  "/hotel/whatsapp/page": "app/hotel/whatsapp/page.js",
+  "/page": "app/page.js"
+}
